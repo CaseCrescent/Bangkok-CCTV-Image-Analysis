@@ -1,0 +1,94 @@
+{
+  "n_obs": 10125,
+  "effects": {
+    "light rain": {
+      "effect": -0.178,
+      "ci_low": -0.231,
+      "ci_high": -0.125,
+      "p": 4.12e-11,
+      "n_hours": 733
+    },
+    "heavy rain": {
+      "effect": -0.193,
+      "ci_low": -0.269,
+      "ci_high": -0.117,
+      "p": 6.74e-07,
+      "n_hours": 362
+    }
+  },
+  "strict": {
+    "Motorcycles": {
+      "effect": -0.235,
+      "ci_low": -0.304,
+      "ci_high": -0.165,
+      "p": 3.46e-11,
+      "dry_mean": 0.82,
+      "pct": -28.5
+    },
+    "People": {
+      "effect": -0.229,
+      "ci_low": -0.308,
+      "ci_high": -0.149,
+      "p": 1.68e-08,
+      "dry_mean": 1.29,
+      "pct": -17.8
+    },
+    "Buses": {
+      "effect": 0.002,
+      "ci_low": -0.03,
+      "ci_high": 0.034,
+      "p": 0.904,
+      "dry_mean": 0.32,
+      "pct": 0.6
+    },
+    "Cars": {
+      "effect": -0.144,
+      "ci_low": -0.352,
+      "ci_high": 0.064,
+      "p": 0.175,
+      "dry_mean": 6.53,
+      "pct": -2.2
+    }
+  },
+  "strict_n_obs": 7445,
+  "strict_rainy_hours": 800,
+  "checks": {
+    "n_light": 450,
+    "n_heavy": 350,
+    "n_hour_after": 189,
+    "by_road_user": {
+      "Motorcycles": {
+        "light_rain_pct": -22.1,
+        "light_rain_p": 3.35e-06,
+        "heavy_rain_pct": -41.5,
+        "heavy_rain_p": 7.42e-11,
+        "hour_after_pct": -18.6,
+        "hour_after_p": 0.00326
+      },
+      "People": {
+        "light_rain_pct": -14.3,
+        "light_rain_p": 1.76e-05,
+        "heavy_rain_pct": -24.8,
+        "heavy_rain_p": 5.71e-08,
+        "hour_after_pct": -13.6,
+        "hour_after_p": 0.0165
+      },
+      "Buses": {
+        "light_rain_pct": 3.5,
+        "light_rain_p": 0.545,
+        "heavy_rain_pct": -5.3,
+        "heavy_rain_p": 0.397,
+        "hour_after_pct": 6.0,
+        "hour_after_p": 0.454
+      },
+      "Cars": {
+        "light_rain_pct": -0.2,
+        "light_rain_p": 0.939,
+        "heavy_rain_pct": -6.4,
+        "heavy_rain_p": 0.00242,
+        "hour_after_pct": -3.6,
+        "hour_after_p": 0.152
+      }
+    }
+  }
+}
